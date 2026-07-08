@@ -1,0 +1,2133 @@
+/* ===================================
+   NUESTRO MUNDO - CSS PREMIUM
+   PARTE 1
+=================================== */
+
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+
+font-family:'Cormorant Garamond',serif;
+background:#040814;
+color:white;
+overflow-x:hidden;
+line-height:1.7;
+
+}
+
+/* ===========================
+   FONDO
+=========================== */
+
+.background{
+
+position:fixed;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+background:
+radial-gradient(circle at top,#2d4f89 0%,#081120 40%,#02040a 100%);
+
+z-index:-20;
+
+}
+
+/* ===========================
+   ESTRELLAS
+=========================== */
+
+.stars{
+
+position:fixed;
+
+width:100%;
+height:100%;
+
+background-image:
+
+radial-gradient(white 1px,transparent 1px),
+radial-gradient(#b8dcff 1px,transparent 1px);
+
+background-size:
+
+140px 140px,
+220px 220px;
+
+opacity:.45;
+
+animation:starsMove 80s linear infinite;
+
+z-index:-19;
+
+}
+
+/* ===========================
+   LUNA
+=========================== */
+
+.moon{
+
+position:fixed;
+
+top:60px;
+right:60px;
+
+width:130px;
+height:130px;
+
+border-radius:50%;
+
+background:
+
+radial-gradient(circle,#ffffff,#d9eeff);
+
+box-shadow:
+
+0 0 40px white,
+0 0 90px #7fc3ff;
+
+animation:moonGlow 5s ease-in-out infinite;
+
+z-index:-18;
+
+}
+
+/* ===========================
+   NIEBLA
+=========================== */
+
+.fog{
+
+position:fixed;
+
+bottom:0;
+
+width:100%;
+height:220px;
+
+background:linear-gradient(
+to top,
+rgba(255,255,255,.08),
+transparent
+);
+
+filter:blur(25px);
+
+z-index:-17;
+
+}
+
+/* ===========================
+   ANIMACIONES
+=========================== */
+
+@keyframes starsMove
+{
+   
+from{
+background-position:0 0;
+}
+
+to{
+background-position:-900px 900px;
+}
+
+}
+
+@keyframes moonGlow{
+
+50%{
+
+transform:scale(1.06);
+
+box-shadow:
+
+0 0 70px white,
+0 0 140px #8bc8ff;
+
+}
+
+}
+/* ===================================
+   LOGIN PREMIUM
+=================================== */
+
+#login{
+
+min-height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+padding:30px;
+
+}
+
+.login-box{
+
+width:380px;
+
+padding:40px;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(20px);
+
+border:1px solid rgba(255,255,255,.15);
+
+border-radius:30px;
+
+box-shadow:
+
+0 15px 40px rgba(0,0,0,.45),
+0 0 25px rgba(80,160,255,.15);
+
+text-align:center;
+
+animation:fadeUp 1.2s ease;
+
+}
+
+.login-decoration{
+
+font-size:50px;
+
+margin-bottom:20px;
+
+animation:float 4s ease-in-out infinite;
+
+}
+
+.login-box h1{
+
+font-family:'Cinzel',serif;
+
+font-size:36px;
+
+color:#f6e7a7;
+
+margin-bottom:15px;
+
+text-shadow:0 0 15px rgba(255,255,255,.3);
+
+}
+
+.login-box p{
+
+font-size:18px;
+
+margin-bottom:25px;
+
+opacity:.9;
+
+}
+
+.login-box input{
+
+width:100%;
+
+padding:14px 18px;
+
+border:none;
+
+border-radius:15px;
+
+font-size:17px;
+
+margin-bottom:18px;
+
+outline:none;
+
+background:rgba(255,255,255,.9);
+
+}
+
+.login-box button{
+
+width:100%;
+
+padding:15px;
+
+border:none;
+
+border-radius:15px;
+
+background:linear-gradient(135deg,#2b63ff,#68c5ff);
+
+color:white;
+
+font-size:18px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:.35s;
+
+}
+
+.login-box button:hover{
+
+transform:translateY(-3px);
+
+box-shadow:0 10px 25px rgba(80,160,255,.4);
+
+}
+
+#error{
+
+margin-top:15px;
+
+color:#ffb3b3;
+
+font-weight:bold;
+
+}
+
+/* ===================================
+   ANIMACIONES
+=================================== */
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+@keyframes float{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-10px);
+
+}
+
+}
+/* ===================================
+   CONTENIDO GENERAL
+=================================== */
+
+#content{
+
+display:none;
+
+max-width:1300px;
+
+margin:auto;
+
+padding:40px 25px 80px;
+
+}
+
+/* ===================================
+   HERO
+=================================== */
+
+.hero{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+gap:50px;
+
+padding:80px 20px;
+
+flex-wrap:wrap;
+
+}
+
+.hero-left{
+
+flex:1;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+.castle{
+    font-size:180px;
+    filter:drop-shadow(0 0 35px rgba(255,255,255,.35));
+    animation: castle;
+}
+/* ===================================
+   SECCIONES EN DOS COLUMNAS
+=================================== */
+
+.history,
+.dates,
+.bottom-cards,
+.memories,
+.dream-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+
+gap:30px;
+
+margin-top:40px;
+
+}
+
+/* ===================================
+   PERGAMINO
+=================================== */
+
+.scroll{
+
+background:#f8f1dc;
+
+color:#3d2d1a;
+
+padding:25px;
+
+border-radius:18px;
+
+font-size:20px;
+
+line-height:1.9;
+
+box-shadow:0 10px 30px rgba(0,0,0,.3);
+
+}
+
+/* ===================================
+   GALERÍA
+=================================== */
+
+.gallery-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+
+gap:20px;
+
+margin-top:25px;
+
+}
+
+.photo{
+
+height:200px;
+
+border-radius:18px;
+
+background:linear-gradient(135deg,#2d4f89,#6eb8ff);
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+font-size:22px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:.35s;
+
+overflow:hidden;
+
+box-shadow:0 10px 25px rgba(0,0,0,.35);
+
+}
+
+.photo:hover{
+
+transform:scale(1.06);
+
+box-shadow:0 0 25px rgba(120,190,255,.6);
+
+}
+
+/* ===================================
+   LISTAS
+=================================== */
+
+.love-list{
+
+list-style:none;
+
+padding:0;
+
+}
+
+.love-list li{
+
+padding:12px 0;
+
+font-size:20px;
+
+border-bottom:1px solid rgba(255,255,255,.15);
+
+}
+
+/* ===================================
+   RECUERDOS
+=================================== */
+
+.memory-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+
+gap:20px;
+
+margin-top:25px;
+
+}
+
+.memory-box{
+
+background:rgba(255,255,255,.08);
+
+border-radius:18px;
+
+padding:25px;
+
+text-align:center;
+
+transition:.35s;
+
+}
+
+.memory-box:hover{
+
+transform:translateY(-8px);
+
+background:rgba(255,255,255,.13);
+
+}
+
+.memory-box h3{
+
+margin-top:15px;
+
+font-size:22px;
+
+color:#f7e7a8;
+
+}
+/* ===================================
+   BOTÓN DE MÚSICA
+=================================== */
+
+.music-button{
+
+position:fixed;
+
+right:20px;
+
+bottom:20px;
+
+width:65px;
+height:65px;
+
+border:none;
+border-radius:50%;
+
+background:linear-gradient(135deg,#2d6bff,#74d1ff);
+
+color:white;
+
+font-size:28px;
+
+cursor:pointer;
+
+box-shadow:
+0 0 20px rgba(100,180,255,.5);
+
+transition:.35s;
+
+z-index:999;
+
+}
+
+.music-button:hover{
+
+transform:scale(1.12) rotate(15deg);
+
+box-shadow:
+0 0 35px rgba(120,200,255,.8);
+
+}
+
+/* ===================================
+   FLORES DECORATIVAS
+=================================== */
+
+.flowers{
+
+position:fixed;
+
+inset:0;
+
+pointer-events:none;
+
+z-index:-5;
+
+}
+
+.flower{
+
+position:absolute;
+
+font-size:26px;
+
+animation:floatFlower 10s linear infinite;
+
+opacity:.8;
+
+}
+
+.flower1{
+
+top:10%;
+left:8%;
+
+}
+
+.flower2{
+
+top:75%;
+right:10%;
+
+animation-delay:2s;
+
+}
+
+.flower3{
+
+top:45%;
+left:90%;
+
+animation-delay:4s;
+
+}
+
+.flower4{
+
+top:82%;
+left:18%;
+
+animation-delay:6s;
+
+}
+
+/* ===================================
+   ESTRELLAS MÁGICAS
+=================================== */
+
+.magic-stars{
+
+position:fixed;
+
+inset:0;
+
+pointer-events:none;
+
+z-index:-6;
+
+}
+
+.magic-stars span{
+
+position:absolute;
+
+font-size:18px;
+
+color:white;
+
+animation:twinkle 4s infinite;
+
+}
+
+.magic-stars span:nth-child(1){
+
+top:12%;
+left:22%;
+
+}
+
+.magic-stars span:nth-child(2){
+
+top:20%;
+right:18%;
+
+}
+
+.magic-stars span:nth-child(3){
+
+top:52%;
+left:12%;
+
+}
+
+.magic-stars span:nth-child(4){
+
+bottom:18%;
+right:28%;
+
+}
+
+.magic-stars span:nth-child(5){
+
+bottom:30%;
+left:42%;
+
+}
+
+.magic-stars span:nth-child(6){
+
+top:68%;
+right:8%;
+
+}
+
+/* ===================================
+   ANIMACIONES
+=================================== */
+
+@keyframes floatFlower{
+
+0%{
+
+transform:translateY(0) rotate(0deg);
+
+}
+
+50%{
+
+transform:translateY(-15px) rotate(10deg);
+
+}
+
+100%{
+
+transform:translateY(0) rotate(0deg);
+
+}
+
+}
+
+@keyframes twinkle{
+
+0%,100%{
+
+opacity:.3;
+transform:scale(1);
+
+}
+
+50%{
+
+opacity:1;
+transform:scale(1.4);
+
+}
+
+}/* ===================================
+   SUEÑOS
+=================================== */
+
+.dream-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+gap:25px;
+
+margin-top:25px;
+
+}
+
+.dream-item{
+
+background:rgba(255,255,255,.08);
+
+border:1px solid rgba(255,255,255,.12);
+
+border-radius:20px;
+
+padding:30px;
+
+text-align:center;
+
+transition:.4s;
+
+}
+
+.dream-item:hover{
+
+transform:translateY(-10px);
+
+background:rgba(255,255,255,.12);
+
+box-shadow:0 15px 30px rgba(80,160,255,.25);
+
+}
+
+.dream-item h3{
+
+margin:15px 0;
+
+font-size:24px;
+
+color:#f5e4a4;
+
+}
+
+.dream-item p{
+
+font-size:18px;
+
+color:#e6f0ff;
+
+}
+
+/* ===================================
+   CONTADOR
+=================================== */
+
+.counter-box{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:20px;
+
+margin-top:30px;
+
+}
+
+.counter-item{
+
+background:rgba(255,255,255,.08);
+
+padding:20px;
+
+border-radius:18px;
+
+text-align:center;
+
+}
+
+.counter-item span{
+
+display:block;
+
+font-size:38px;
+
+font-weight:bold;
+
+color:#8fd0ff;
+
+font-family:'Cinzel',serif;
+
+}
+
+.counter-item p{
+
+margin-top:10px;
+
+font-size:18px;
+
+}
+
+/* ===================================
+   FRASE
+=================================== */
+
+.quote{
+
+margin:70px 0;
+
+text-align:center;
+
+}
+
+.quote blockquote{
+
+font-size:34px;
+
+font-style:italic;
+
+font-family:'Great Vibes',cursive;
+
+color:#fff4c2;
+
+text-shadow:0 0 15px rgba(255,255,255,.25);
+
+}
+
+/* ===================================
+   RESPONSIVE
+=================================== */
+
+@media(max-width:768px){
+
+.hero{
+
+text-align:center;
+
+}
+
+.hero-right h2{
+
+font-size:36px;
+
+}
+
+.hero-right h3{
+
+font-size:22px;
+
+}
+
+.castle{
+
+font-size:120px;
+
+}
+
+.counter-box{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+}
+/* ===================================
+   PROMESAS
+=================================== */
+
+.promise-list{
+
+display:grid;
+
+gap:18px;
+
+margin-top:25px;
+
+}
+
+.promise-item{
+
+background:rgba(255,255,255,.08);
+
+padding:18px;
+
+border-radius:18px;
+
+border-left:5px solid #8fd0ff;
+
+font-size:20px;
+
+transition:.35s;
+
+}
+
+.promise-item:hover{
+
+transform:translateX(8px);
+
+background:rgba(255,255,255,.13);
+
+}
+
+/* ===================================
+   MENSAJE SECRETO
+=================================== */
+
+.secret-message{
+
+margin-top:60px;
+
+}
+
+.secret-btn{
+
+margin-top:25px;
+
+padding:15px 30px;
+
+border:none;
+
+border-radius:30px;
+
+background:linear-gradient(135deg,#3d7dff,#7edbff);
+
+color:white;
+
+font-size:18px;
+
+cursor:pointer;
+
+transition:.35s;
+
+}
+
+.secret-btn:hover{
+
+transform:scale(1.08);
+
+box-shadow:0 0 25px rgba(120,200,255,.6);
+
+}
+
+/* ===================================
+   LIBRO DE RECUERDOS
+=================================== */
+
+.book-pages{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:25px;
+
+margin-top:25px;
+
+}
+
+.page{
+
+background:rgba(255,255,255,.08);
+
+padding:25px;
+
+border-radius:20px;
+
+transition:.35s;
+
+}
+
+.page:hover{
+
+transform:rotate(-1deg) scale(1.03);
+
+background:rgba(255,255,255,.12);
+
+}
+
+.page h3{
+
+margin-bottom:15px;
+
+color:#ffeaa7;
+
+}
+
+/* ===================================
+   CORAZONES FLOTANTES
+=================================== */
+
+.floating-hearts{
+
+position:fixed;
+
+inset:0;
+
+pointer-events:none;
+
+z-index:-4;
+
+}
+
+.floating-hearts span{
+
+position:absolute;
+
+font-size:22px;
+
+animation:heartFloat 10s linear infinite;
+
+opacity:.7;
+
+}
+
+.floating-hearts span:nth-child(1){
+
+left:8%;
+bottom:10%;
+
+}
+
+.floating-hearts span:nth-child(2){
+
+left:25%;
+bottom:20%;
+
+animation-delay:2s;
+
+}
+
+.floating-hearts span:nth-child(3){
+
+left:50%;
+bottom:8%;
+
+animation-delay:4s;
+
+}
+
+.floating-hearts span:nth-child(4){
+
+left:70%;
+bottom:18%;
+
+animation-delay:6s;
+
+}
+
+.floating-hearts span:nth-child(5){
+
+left:88%;
+bottom:12%;
+
+animation-delay:8s;
+
+}
+
+.floating-hearts span:nth-child(6){
+
+left:40%;
+bottom:5%;
+
+animation-delay:10s;
+
+}
+
+@keyframes heartFloat{
+
+0%{
+
+transform:translateY(0);
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(-120vh);
+opacity:0;
+
+}
+
+}
+/* ===================================
+   FOOTER
+=================================== */
+
+footer{
+
+margin-top:100px;
+
+padding:50px 20px;
+
+text-align:center;
+
+background:rgba(255,255,255,.05);
+
+border-top:1px solid rgba(255,255,255,.10);
+
+backdrop-filter:blur(10px);
+
+}
+
+footer p{
+
+font-size:26px;
+
+font-family:'Cinzel',serif;
+
+color:#f5e4a4;
+
+margin-bottom:10px;
+
+}
+
+footer small{
+
+font-size:18px;
+
+color:#cfdfff;
+
+}
+
+/* ===================================
+   EFECTO DE BRILLO
+=================================== */
+
+.card::before{
+
+content:"";
+
+position:absolute;
+
+top:-100%;
+
+left:-100%;
+
+width:200%;
+
+height:200%;
+
+background:linear-gradient(
+
+120deg,
+
+transparent,
+
+rgba(255,255,255,.12),
+
+transparent
+
+);
+
+transform:rotate(25deg);
+
+transition:1s;
+
+pointer-events:none;
+
+}
+
+.card{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.card:hover::before{
+
+top:100%;
+
+left:100%;
+
+}
+
+/* ===================================
+   BARRA DE SCROLL
+=================================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#07111f;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#5aaeff;
+
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#82c8ff;
+
+}
+
+/* ===================================
+   SELECCIÓN DE TEXTO
+=================================== */
+
+::selection{
+
+background:#5aaeff;
+
+color:white;
+
+}
+/* ===================================
+   EFECTOS DE LUZ
+=================================== */
+
+.light-rays{
+
+position:fixed;
+
+top:-30%;
+
+left:-20%;
+
+width:140%;
+
+height:140%;
+
+background:
+radial-gradient(circle,
+rgba(255,255,255,.08) 0%,
+transparent 60%);
+
+pointer-events:none;
+
+animation:lightMove 12s ease-in-out infinite;
+
+z-index:-7;
+
+}
+
+/* ===================================
+   TÍTULOS
+=================================== */
+
+h1,h2,h3{
+
+letter-spacing:1px;
+
+}
+
+h2{
+
+position:relative;
+
+display:inline-block;
+
+padding-bottom:8px;
+
+}
+
+h2::after{
+
+content:"";
+
+position:absolute;
+
+left:0;
+
+bottom:0;
+
+width:70%;
+
+height:2px;
+
+background:linear-gradient(
+90deg,
+#ffe9a8,
+transparent
+);
+
+}
+
+/* ===================================
+   ENLACES
+=================================== */
+
+a{
+
+color:#9fd8ff;
+
+text-decoration:none;
+
+transition:.3s;
+
+}
+
+a:hover{
+
+color:#ffffff;
+
+text-shadow:0 0 10px #8fd0ff;
+
+}
+
+/* ===================================
+   TRANSICIÓN GENERAL
+=================================== */
+
+section{
+
+animation:fadeSection .8s ease;
+
+}
+
+@keyframes fadeSection{
+
+from{
+
+opacity:0;
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+/* ===================================
+   MOVIMIENTO DE LA LUZ
+=================================== */
+
+@keyframes lightMove{
+
+0%,100%{
+
+transform:rotate(0deg);
+
+}
+
+50%{
+
+transform:rotate(8deg);
+
+}
+
+}
+/* ===================================
+   EFECTO GLASS PREMIUM
+=================================== */
+
+.card{
+
+border:1px solid rgba(255,255,255,.18);
+
+background:linear-gradient(
+145deg,
+rgba(255,255,255,.12),
+rgba(255,255,255,.05)
+);
+
+box-shadow:
+0 10px 40px rgba(0,0,0,.35),
+0 0 25px rgba(90,174,255,.15);
+
+}
+
+/* ===================================
+   BOTONES
+=================================== */
+
+button,
+.secret-btn,
+.music-button{
+
+font-family:'Cinzel',serif;
+
+letter-spacing:1px;
+
+}
+
+button:active,
+.secret-btn:active,
+.music-button:active{
+
+transform:scale(.96);
+
+}
+
+/* ===================================
+   FOTOS
+=================================== */
+
+.photo{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.photo::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+left:-120%;
+
+width:70%;
+height:100%;
+
+background:linear-gradient(
+90deg,
+transparent,
+rgba(255,255,255,.35),
+transparent
+);
+
+transform:skewX(-20deg);
+
+transition:.8s;
+
+}
+
+.photo:hover::before{
+
+left:150%;
+
+}
+
+/* ===================================
+   TÍTULO PRINCIPAL
+=================================== */
+
+.hero-right h2{
+
+    background: linear-gradient(
+        90deg,
+        #fff7c8,
+        #bfe5ff,
+        #fff7c8
+    );
+
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    background-size: 200%;
+
+    animation: titleGlow 6s linear infinite;
+
+
+}
+
+/* ===================================
+   EFECTO RESPLANDOR
+=================================== */
+
+@keyframes titleGlow{
+
+0%{
+
+background-position:0%;
+
+}
+
+100%{
+
+background-position:200%;
+
+}
+
+}
+
+/* ===================================
+   HOVER SUAVE
+=================================== */
+
+.card,
+.photo,
+.memory-box,
+.promise-item,
+.dream-item{
+
+transition:
+transform .35s ease,
+box-shadow .35s ease,
+background .35s ease;
+
+}
+/* ===================================
+   EFECTOS PREMIUM
+=================================== */
+
+.hero{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.hero::before{
+
+content:"";
+
+position:absolute;
+
+top:-50%;
+left:-50%;
+
+width:200%;
+height:200%;
+
+background:radial-gradient(
+circle,
+rgba(255,255,255,.08),
+transparent 60%
+);
+
+animation:heroGlow 12s linear infinite;
+
+pointer-events:none;
+
+}
+
+/* ===================================
+   BORDES DORADOS
+=================================== */
+
+.card{
+    border: 1px solid rgba(255,230,150,.45);
+}
+/* ===================================
+   ANIMACIÓN DE ENTRADA
+=================================== */
+
+.card,
+.hero,
+.gallery-section,
+.promise,
+.secret-letter,
+.memories,
+.dreams,
+.counter-section,
+.destiny{
+
+animation:appear 1s ease both;
+
+}
+
+@keyframes appear{
+
+0%{
+
+opacity:0;
+transform:translateY(40px);
+
+}
+
+100%{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+/* ===================================
+   EFECTO HOVER EN TÍTULOS
+=================================== */
+
+.card h2:hover{
+
+color:#ffffff;
+
+text-shadow:
+
+0 0 15px #9fd8ff,
+0 0 30px #6fbfff;
+
+transition:.4s;
+
+}
+
+/* ===================================
+   EFECTO CRISTAL PREMIUM
+=================================== */
+
+.login-box,
+.card{
+
+backdrop-filter:blur(25px);
+
+-webkit-backdrop-filter:blur(25px);
+
+}
+
+/* ===================================
+   BRILLO EN EL BOTÓN
+=================================== */
+
+button{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+button::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:-120%;
+
+width:60%;
+
+height:100%;
+
+background:
+
+linear-gradient(
+
+90deg,
+
+transparent,
+
+rgba(255,255,255,.45),
+
+transparent
+
+);
+
+transition:.8s;
+
+}
+
+button:hover::before{
+
+left:150%;
+
+}
+
+/* ===================================
+   IMÁGENES DE GALERÍA
+=================================== */
+
+.photo img{
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+display:block;
+
+border-radius:18px;
+
+}
+
+/* ===================================
+   TRANSICIÓN SUAVE
+=================================== */
+
+*{
+
+transition:
+
+background .3s,
+color .3s,
+box-shadow .3s;
+
+}
+/* ===================================
+   EFECTO DE CRISTALES
+=================================== */
+
+.card::after{
+
+content:"";
+
+position:absolute;
+
+top:0;
+left:0;
+
+width:100%;
+height:100%;
+
+border-radius:28px;
+
+background:linear-gradient(
+180deg,
+rgba(255,255,255,.08),
+transparent 40%
+);
+
+pointer-events:none;
+
+}
+
+/* ===================================
+   SOMBRAS PREMIUM
+=================================== */
+
+.card:hover{
+
+box-shadow:
+
+0 20px 45px rgba(0,0,0,.45),
+0 0 35px rgba(120,190,255,.25);
+
+}
+
+/* ===================================
+   HERO RESPONSIVE
+=================================== */
+
+@media (max-width:900px){
+
+.hero{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+.hero-right{
+
+width:100%;
+
+}
+
+.castle{
+
+font-size:130px;
+
+}
+
+.hero-right h2{
+
+font-size:42px;
+animation: castle 4s ease-in-out infinite;
+}
+
+.hero-right p{
+
+margin:auto;
+
+}
+
+}
+
+/* ===================================
+   GALERÍA PREMIUM
+=================================== */
+
+.gallery-grid{
+
+margin-top:35px;
+
+}
+
+.photo{
+
+border:2px solid rgba(255,255,255,.12);
+
+}
+
+.photo:hover{
+
+border-color:#9fd8ff;
+
+}
+
+/* ===================================
+   TARJETAS
+=================================== */
+
+.card p{
+
+color:#edf5ff;
+
+}
+
+.card strong{
+
+color:#ffe9a8;
+
+}
+
+/* ===================================
+   FOOTER
+=================================== */
+
+footer{
+
+backdrop-filter:blur(15px);
+
+}
+/* ===================================
+   EFECTOS FINALES PREMIUM
+=================================== */
+
+.hero-right{
+
+animation:slideRight 1.2s ease;
+
+}
+
+.hero-left{
+
+animation:slideLeft 1.2s ease;
+
+}
+
+@keyframes slideLeft{
+
+from{
+
+opacity:0;
+transform:translateX(-80px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateX(0);
+
+}
+
+}
+
+@keyframes slideRight{
+
+from{
+
+opacity:0;
+transform:translateX(80px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateX(0);
+
+}
+
+}
+
+/* ===================================
+   BORDES LUMINOSOS
+=================================== */
+
+.login-box,
+.card{
+
+box-shadow:
+
+0 15px 35px rgba(0,0,0,.35),
+0 0 30px rgba(100,180,255,.18);
+
+}
+
+/* ===================================
+   EFECTO EN BOTONES
+=================================== */
+
+button:hover,
+.secret-btn:hover{
+
+background:linear-gradient(
+135deg,
+#4b8dff,
+#8bdcff
+);
+
+}
+
+/* ===================================
+   FOTO HOVER
+=================================== */
+
+.photo:hover{
+
+transform:scale(1.08) rotate(1deg);
+
+}
+
+/* ===================================
+   TITULO PRINCIPAL
+=================================== */
+
+.hero-right h2{
+
+text-shadow:
+
+0 0 10px rgba(255,255,255,.4),
+0 0 25px rgba(120,190,255,.5);
+
+}
+
+/* ===================================
+   PIE DE PÁGINA
+=================================== */
+
+footer{
+
+margin-bottom:30px;
+
+}
+/* ===================================
+   CSS PREMIUM - PARTE FINAL
+=================================== */
+
+/* Aparición suave de todas las secciones */
+
+section{
+
+animation:fadeSection 1s ease both;
+
+}
+
+@keyframes fadeSection{
+
+0%{
+opacity:0;
+transform:translateY(40px);
+}
+
+100%{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+/* Separación entre secciones */
+
+section{
+
+margin-bottom:70px;
+
+}
+
+/* Efecto al pasar el dedo */
+
+.card:hover{
+
+transform:translateY(-12px) scale(1.02);
+
+}
+
+/* Iconos */
+
+.card h2{
+
+display:flex;
+align-items:center;
+gap:12px;
+
+}
+
+/* Texto */
+
+p{
+
+letter-spacing:.3px;
+
+}
+
+/* Botones */
+
+button,
+.secret-btn{
+
+border:1px solid rgba(255,255,255,.15);
+
+}
+
+/* Responsive */
+
+@media(max-width:600px){
+
+.login-box{
+
+width:95%;
+
+padding:25px;
+
+}
+
+.hero{
+
+padding:40px 10px;
+
+}
+
+.hero-right h2{
+
+font-size:30px;
+
+}
+
+.hero-right h3{
+
+font-size:20px;
+
+}
+
+.card{
+    padding:22px;
+}
+
+.photo{
+    height:150px;
+}
+
+}   /* Cierra el @media */
+
+/* FIN */
